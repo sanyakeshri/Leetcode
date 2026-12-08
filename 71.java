@@ -7,6 +7,7 @@ class Solution {
 
         if (s.length() != t.length()) {
             return false;
+        
         }
 
         int[] count = new int[26];
